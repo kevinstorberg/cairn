@@ -34,8 +34,7 @@ from fastapi import Depends
 from db.unit_of_work import UnitOfWork, get_unit_of_work
 
 
-async def create_project(uow: UnitOfWork = Depends(get_unit_of_work)):
-    ...
+async def create_project(uow: UnitOfWork = Depends(get_unit_of_work)): ...
 ```
 
 Use `unit_of_work()` in scripts, jobs, tools, and graph nodes. Successful blocks

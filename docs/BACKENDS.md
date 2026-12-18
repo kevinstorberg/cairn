@@ -39,9 +39,7 @@ YAML should not be consulted:
 from assets.backends import create_storage_backend
 from config.models import StorageConfig
 
-storage = create_storage_backend(
-    StorageConfig(backend="local", local_path="./storage")
-)
+storage = create_storage_backend(StorageConfig(backend="local", local_path="./storage"))
 ```
 
 The same pattern exists for `CacheConfig` and `MemoryConfig`.

@@ -17,7 +17,7 @@ def create_cache_backend(config: CacheConfig) -> CacheBackend:
 
         return RedisCacheBackend()
 
-    raise ValueError(f"Unknown cache backend: {backend_name}. " f"Valid options: memory, redis")
+    raise ValueError(f"Unknown cache backend: {backend_name}. Valid options: memory, redis")
 
 
 @singleton

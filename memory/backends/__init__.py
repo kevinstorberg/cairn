@@ -26,7 +26,7 @@ def create_memory_backend(config: MemoryConfig) -> MemoryBackend:
 
         return PineconeBackend()
     else:
-        raise ValueError(f"Unknown memory backend: {backend_name}. " f"Valid options: in_memory, pgvector, pinecone")
+        raise ValueError(f"Unknown memory backend: {backend_name}. Valid options: in_memory, pgvector, pinecone")
 
 
 @singleton

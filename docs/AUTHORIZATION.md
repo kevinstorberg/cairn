@@ -49,8 +49,7 @@ async def read_project(
             allow_owner=True,
         )
     ),
-):
-    ...
+): ...
 ```
 
 ## Audit Hooks
