@@ -172,7 +172,7 @@ def test_ci_runs_frontend_checks():
     workflow = _workflow("test.yml")
     steps = workflow["jobs"]["test"]["steps"]
     commands = [step.get("run", "") for step in steps]
-    setup_node = next(step for step in steps if step.get("uses") == "actions/setup-node@v4")
+    setup_node = next(step for step in steps if step.get("uses") == "actions/setup-node@v6")
 
     assert setup_node["with"]["node-version"] == "22"
     assert setup_node["with"]["cache-dependency-path"] == "frontend/package-lock.json"
@@ -225,7 +225,7 @@ def test_security_workflow_checks_lockfile_vulnerabilities_and_secrets():
     assert any(command == "make frontend-audit" for command in vulnerability_commands)
     assert all("pip install --upgrade" not in command for command in vulnerability_commands)
     assert all("--ignore-vuln" not in command for command in vulnerability_commands)
-    assert any(step.get("uses") == "gitleaks/gitleaks-action@v2" for step in secret_steps)
+    assert any(step.get("uses") == "gitleaks/gitleaks-action@v3" for step in secret_steps)
 
 
 @pytest.mark.unit

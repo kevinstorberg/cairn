@@ -31,7 +31,7 @@ def create_storage_backend(config: StorageConfig) -> StorageBackend:
 
         return S3Storage()
 
-    raise ValueError(f"Unknown storage backend: {backend_name!r}. " f"Valid options: local, s3")
+    raise ValueError(f"Unknown storage backend: {backend_name!r}. Valid options: local, s3")
 
 
 def get_storage_backend() -> StorageBackend:

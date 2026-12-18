@@ -82,11 +82,7 @@ from sqlalchemy import select
 from sqlalchemy.orm import selectinload
 
 
-result = await session.execute(
-    select(Node)
-    .where(Node.id == node_id)
-    .options(selectinload(Node.children))
-)
+result = await session.execute(select(Node).where(Node.id == node_id).options(selectinload(Node.children)))
 node = result.scalar_one()
 children = node.children
 ```
