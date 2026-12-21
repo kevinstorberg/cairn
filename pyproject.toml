@@ -23,20 +23,20 @@ packages = [
 
 [tool.poetry.dependencies]
 python = "^3.11"
-fastapi = {version = "^0.141.1", extras = ["standard"]}
-uvicorn = "^0.52.4"
+fastapi = {version = "^0.168.3", extras = ["standard"]}
+uvicorn = "^0.58.0"
 pydantic = "^2.13"
 pydantic-settings = "^2.15.0"
 python-dotenv = "^1.2.3"
 sqlalchemy = {extras = ["asyncio"], version = "^2.0"}
-asyncpg = "^0.31.0"
+asyncpg = "^0.32.0"
 alembic = "^1.19.1"
 psycopg2-binary = "^2.9"
-httpx = "^0.28.0"
+httpx = "^0.29.0"
 pyyaml = "^6.0.1"
 structlog = "^26.1"
 apscheduler = "^3.11.3"
-websockets = "^16.1.1"
+websockets = "^17.4.0"
 langgraph = "^1.2.4"
 nest-asyncio = "^1.6.0"
 langchain-core = "^1.6.1"
@@ -50,7 +50,7 @@ numpy = "^2.0.0"
 pytest = "^9.1.1"
 pytest-asyncio = "^1.4.0"
 pytest-cov = "^7.1.0"
-ruff = "0.16.6"
+ruff = "0.17.8"
 respx = "^0.23.1"
 pre-commit = "^4.6.2"
 pip-audit = "^2.10.1"
@@ -73,7 +73,7 @@ optional = true
 
 [tool.poetry.group.pinecone.dependencies]
 # Later SDKs introduce either vulnerable orjson or a plugin conflicting with patched developer tools.
-pinecone = "7.0.1"
+pinecone = "11.0.0"
 
 [tool.poetry.group.pgvector]
 optional = true
